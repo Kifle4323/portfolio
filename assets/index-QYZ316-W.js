@@ -25017,7 +25017,7 @@ const oL = {
         })]
     })
 }
-  , lL = "/assets/ephrem-profile-D_BBXRgH.jpg"
+  , lL = "/assets/profile.png"
   , uL = [{
     name: "React",
     icon: "⚛️"
